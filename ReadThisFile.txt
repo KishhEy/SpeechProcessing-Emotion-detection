@@ -1,0 +1,15 @@
+Before Running the Python Code :
+
+1.Create a python environment ( .venv )
+2.install pip
+3. Libraries installed:
+   pip install Flask torch transformers librosa requests (in terminal)
+
+
+TO RUN :
+     python app.py (in terminal)
+5. open this link on your browser
+
+     http://127.0.0.1:5000
+
+
